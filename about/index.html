@@ -1,0 +1,75 @@
+<!DOCTYPE html><html lang="en"><head><script>
+      (() => {
+        const saved = localStorage.getItem("theme");
+        const dark =
+          saved === "dark" ||
+          (!saved && window.matchMedia("(prefers-color-scheme: dark)").matches);
+        document.documentElement.classList.toggle("dark", dark);
+      })();
+    </script><meta charset="UTF-8"><meta name="viewport" content="width=device-width"><meta name="generator" content="Astro v7.0.9"><meta name="description" content="Background, community work, amateur radio, and signing keys for Kevin P. Inscoe."><link rel="canonical" href="https://kevininscoe.com/about/"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate" type="application/rss+xml" title="Kevin P. Inscoe RSS" href="/rss.xml"><title>About — Kevin P. Inscoe</title><meta property="og:type" content="website"><meta property="og:title" content="About — Kevin P. Inscoe"><meta property="og:description" content="Background, community work, amateur radio, and signing keys for Kevin P. Inscoe."><meta property="og:url" content="https://kevininscoe.com/about/"><meta property="og:image" content="https://kevininscoe.com/og-default.svg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="About — Kevin P. Inscoe"><meta name="twitter:description" content="Background, community work, amateur radio, and signing keys for Kevin P. Inscoe."><meta name="twitter:image" content="https://kevininscoe.com/og-default.svg"><!-- Domain verification for Have I Been Pwned, carried over from the legacy site. --><meta name="have-i-been-pwned-verification" content="dweb_q097yox616ipk49fui3zszt0"><style>.page[data-astro-cid-ta2fbyqs]{padding:5rem 1rem 0}
+</style><link rel="stylesheet" href="/_astro/BaseLayout.DKLndzdL.css"></head><body><header class="site-header" data-astro-cid-nen7h5rs><div class="site-shell header-inner" data-astro-cid-nen7h5rs><a class="site-name" href="/" data-astro-cid-nen7h5rs>Kevin P. Inscoe</a><nav aria-label="Primary navigation" data-astro-cid-nen7h5rs><ul data-astro-cid-nen7h5rs><li data-astro-cid-nen7h5rs><a href="/" data-astro-cid-nen7h5rs>Home</a></li><li data-astro-cid-nen7h5rs><a href="/about/" aria-current="page" data-astro-cid-nen7h5rs>About</a></li><li data-astro-cid-nen7h5rs><a href="/projects/" data-astro-cid-nen7h5rs>Projects</a></li><li data-astro-cid-nen7h5rs><a href="/resume/" data-astro-cid-nen7h5rs>Résumé</a></li><li data-astro-cid-nen7h5rs><a href="/contact/" data-astro-cid-nen7h5rs>Contact</a></li></ul></nav><button id="theme-toggle" class="theme-toggle" type="button" aria-label="Change color theme" data-astro-cid-l6lhmie6><span aria-hidden="true" data-astro-cid-l6lhmie6>◐</span><span class="theme-label" data-astro-cid-l6lhmie6>Theme</span></button><script>
+  const root = document.documentElement;
+  const button = document.getElementById("theme-toggle");
+
+  function preferredTheme() {
+    const saved = localStorage.getItem("theme");
+    if (saved === "light" || saved === "dark") return saved;
+    return window.matchMedia("(prefers-color-scheme: dark)").matches
+      ? "dark"
+      : "light";
+  }
+
+  function applyTheme(theme) {
+    root.classList.toggle("dark", theme === "dark");
+    root.dataset.theme = theme;
+  }
+
+  applyTheme(preferredTheme());
+
+  button?.addEventListener("click", () => {
+    const next = root.classList.contains("dark") ? "light" : "dark";
+    localStorage.setItem("theme", next);
+    applyTheme(next);
+  });
+</script></div></header><main><article class="content-column prose prose-site page" data-astro-cid-ta2fbyqs><h1 id="about">About</h1>
+<p>Site reliability, platform, cloud and Linux engineer, software
+<a href="https://wiki.kevininscoe.com/wiki/index.php?title=Difference_between_coder,_programmer,_developer_and_engineer">developer</a>,
+Unix graybeard, radio and electronics enthusiast, train buff, writer, husband,
+father, and compassionate servant of Christ.</p>
+<p>I have spent 40 continuous years in computer and hardware support, starting
+professionally in 1984, and have run this web site in one form or another since
+1995. I now live in Greeneville, Tennessee, about 30 minutes from the Great Smoky
+Mountains and the Cherokee National Forest.</p>
+<h2 id="community">Community</h2>
+<ul>
+<li>Original founder of <a href="http://cfgeeks.org">The Central Florida Geeks</a>.</li>
+<li>Founder of the original <a href="https://twitter.com/orlandotraffic">Orlando Traffic Project</a>.</li>
+<li>Contributor to the <a href="https://www.gentoo.org/inside-gentoo/developers/">Gentoo Linux</a>
+project: ebuilds and bug fixes.</li>
+</ul>
+<h2 id="amateur-radio">Amateur radio</h2>
+<ul>
+<li>FCC-licensed amateur radio operator, call sign
+<a href="https://wireless2.fcc.gov/UlsApp/UlsSearch/license.jsp?licKey=2340972">KE3VIN</a>.</li>
+<li><a href="http://www.arrl.org/grid-squares">ARRL grid square</a>: <strong>EM86mc</strong>.</li>
+<li>More detail on <a href="https://www.qrz.com/db/KE3VIN">QRZ</a> and my
+<a href="https://www.radioreference.com/apps/user/KE3VIN">RadioReference.com profile</a>.</li>
+</ul>
+<h2 id="keys-and-verification">Keys and verification</h2>
+<ul>
+<li>SSH public key used to sign Git commits:
+<a href="/.well-known/allowed_signers">/.well-known/allowed_signers</a></li>
+<li>GnuPG repository signing public key: <a href="/keys/gpg.key">/keys/gpg.key</a></li>
+<li>GnuPG personal public key:
+<a href="https://github.com/kevinpinscoe/dotfiles/blob/main/kevinpinscoe_gpg_public_key.asc">kevinpinscoe_gpg_public_key.asc</a></li>
+<li>Personal key fingerprint: <code>FEDA8FCBA361BCF21C5AEE68400D83215F6726D6</code></li>
+</ul>
+<h2 id="elsewhere">Elsewhere</h2>
+<ul>
+<li>Code: <a href="https://github.com/kevinpinscoe">github.com/kevinpinscoe</a></li>
+<li>Professional: <a href="https://www.linkedin.com/in/kevininscoe/">linkedin.com/in/kevininscoe</a></li>
+<li>Technical wiki: <a href="https://wiki.kevininscoe.com/wiki/">wiki.kevininscoe.com</a></li>
+<li>Field notes: <a href="https://links.kevininscoe.com/">links.kevininscoe.com</a></li>
+<li>Personality type: <a href="https://www.16personalities.com/istj-personality">ISTJ</a></li>
+</ul>
+</article></main><footer data-astro-cid-jo6i4kqk><div class="site-shell footer-inner" data-astro-cid-jo6i4kqk><div data-astro-cid-jo6i4kqk><strong data-astro-cid-jo6i4kqk>Kevin P. Inscoe</strong><p data-astro-cid-jo6i4kqk>Site Reliability, Platform, Cloud and Linux Engineer</p><p data-astro-cid-jo6i4kqk>© 1995–2026 Kevin P. Inscoe</p></div><ul data-astro-cid-jo6i4kqk><li data-astro-cid-jo6i4kqk><a href="https://github.com/kevinpinscoe" rel="me" data-astro-cid-jo6i4kqk>GitHub</a></li><li data-astro-cid-jo6i4kqk><a href="https://www.linkedin.com/in/kevininscoe/" rel="me" data-astro-cid-jo6i4kqk>LinkedIn</a></li><li data-astro-cid-jo6i4kqk><a href="https://wiki.kevininscoe.com/wiki/" rel="me" data-astro-cid-jo6i4kqk>Wiki</a></li><li data-astro-cid-jo6i4kqk><a href="https://www.qrz.com/db/KE3VIN" rel="me" data-astro-cid-jo6i4kqk>QRZ · KE3VIN</a></li></ul></div></footer></body></html>

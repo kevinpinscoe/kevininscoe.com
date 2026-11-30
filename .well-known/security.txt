@@ -1,0 +1,17 @@
+# Security contact information for kevininscoe.com
+# https://www.rfc-editor.org/rfc/rfc9116
+
+Contact: mailto:kevin.inscoe@gmail.com
+Contact: https://github.com/kevinpinscoe/.github/security/advisories/new
+
+Expires: 2027-07-26T00:00:00.000Z
+
+Encryption: https://raw.githubusercontent.com/kevinpinscoe/dotfiles/main/kevinpinscoe_gpg_public_key.asc
+# OpenPGP primary fingerprint — verify the key before use:
+#   FEDA 8FCB A361 BCF2 1C5A  EE68 400D 8321 5F67 26D6
+
+Policy: https://github.com/kevinpinscoe/.github/blob/main/SECURITY.md
+
+Preferred-Languages: en
+
+Canonical: https://kevininscoe.com/.well-known/security.txt

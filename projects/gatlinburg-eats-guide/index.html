@@ -1,0 +1,39 @@
+<!DOCTYPE html><html lang="en"><head><script>
+      (() => {
+        const saved = localStorage.getItem("theme");
+        const dark =
+          saved === "dark" ||
+          (!saved && window.matchMedia("(prefers-color-scheme: dark)").matches);
+        document.documentElement.classList.toggle("dark", dark);
+      })();
+    </script><meta charset="UTF-8"><meta name="viewport" content="width=device-width"><meta name="generator" content="Astro v7.0.9"><meta name="description" content="Three years of my own research into where to eat around Gatlinburg and the Smokies."><link rel="canonical" href="https://kevininscoe.com/projects/gatlinburg-eats-guide/"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate" type="application/rss+xml" title="Kevin P. Inscoe RSS" href="/rss.xml"><title>Gatlinburg Eats — Kevin P. Inscoe</title><meta property="og:type" content="website"><meta property="og:title" content="Gatlinburg Eats — Kevin P. Inscoe"><meta property="og:description" content="Three years of my own research into where to eat around Gatlinburg and the Smokies."><meta property="og:url" content="https://kevininscoe.com/projects/gatlinburg-eats-guide/"><meta property="og:image" content="https://kevininscoe.com/media/gatlinburg_eats_logo.png"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Gatlinburg Eats — Kevin P. Inscoe"><meta name="twitter:description" content="Three years of my own research into where to eat around Gatlinburg and the Smokies."><meta name="twitter:image" content="https://kevininscoe.com/media/gatlinburg_eats_logo.png"><!-- Domain verification for Have I Been Pwned, carried over from the legacy site. --><meta name="have-i-been-pwned-verification" content="dweb_q097yox616ipk49fui3zszt0"><style>.project[data-astro-cid-s35pujdj]{padding:5rem 1rem 0}header[data-astro-cid-s35pujdj]{margin-bottom:3rem}h1[data-astro-cid-s35pujdj]{font-family:var(--font-serif);letter-spacing:-.04em;margin:.5rem 0 1rem;font-size:clamp(2.6rem,9vw,5rem);font-weight:400;line-height:.98}.dek[data-astro-cid-s35pujdj]{color:var(--muted);font-size:1.25rem;line-height:1.5}.actions[data-astro-cid-s35pujdj],.tags[data-astro-cid-s35pujdj]{flex-wrap:wrap;gap:.65rem;display:flex}.actions[data-astro-cid-s35pujdj]{margin-block:1.5rem}.tags[data-astro-cid-s35pujdj]{margin:0;padding:0;list-style:none}.hero-image[data-astro-cid-s35pujdj]{border:1px solid var(--border);border-radius:1rem;width:100%;margin-bottom:2.5rem}.gallery[data-astro-cid-s35pujdj]{margin-top:4rem}.gallery[data-astro-cid-s35pujdj] h2[data-astro-cid-s35pujdj]{font-family:var(--font-serif);font-size:2.25rem;font-weight:400}.gallery[data-astro-cid-s35pujdj]>div[data-astro-cid-s35pujdj]{grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:1rem;display:grid}.gallery[data-astro-cid-s35pujdj] img[data-astro-cid-s35pujdj]{border:1px solid var(--border);border-radius:.75rem;width:100%}
+</style><link rel="stylesheet" href="/_astro/BaseLayout.DKLndzdL.css"></head><body><header class="site-header" data-astro-cid-nen7h5rs><div class="site-shell header-inner" data-astro-cid-nen7h5rs><a class="site-name" href="/" data-astro-cid-nen7h5rs>Kevin P. Inscoe</a><nav aria-label="Primary navigation" data-astro-cid-nen7h5rs><ul data-astro-cid-nen7h5rs><li data-astro-cid-nen7h5rs><a href="/" data-astro-cid-nen7h5rs>Home</a></li><li data-astro-cid-nen7h5rs><a href="/about/" data-astro-cid-nen7h5rs>About</a></li><li data-astro-cid-nen7h5rs><a href="/projects/" aria-current="page" data-astro-cid-nen7h5rs>Projects</a></li><li data-astro-cid-nen7h5rs><a href="/resume/" data-astro-cid-nen7h5rs>Résumé</a></li><li data-astro-cid-nen7h5rs><a href="/contact/" data-astro-cid-nen7h5rs>Contact</a></li></ul></nav><button id="theme-toggle" class="theme-toggle" type="button" aria-label="Change color theme" data-astro-cid-l6lhmie6><span aria-hidden="true" data-astro-cid-l6lhmie6>◐</span><span class="theme-label" data-astro-cid-l6lhmie6>Theme</span></button><script>
+  const root = document.documentElement;
+  const button = document.getElementById("theme-toggle");
+
+  function preferredTheme() {
+    const saved = localStorage.getItem("theme");
+    if (saved === "light" || saved === "dark") return saved;
+    return window.matchMedia("(prefers-color-scheme: dark)").matches
+      ? "dark"
+      : "light";
+  }
+
+  function applyTheme(theme) {
+    root.classList.toggle("dark", theme === "dark");
+    root.dataset.theme = theme;
+  }
+
+  applyTheme(preferredTheme());
+
+  button?.addEventListener("click", () => {
+    const next = root.classList.contains("dark") ? "light" : "dark";
+    localStorage.setItem("theme", next);
+    applyTheme(next);
+  });
+</script></div></header><main><article class="content-column project" data-astro-cid-s35pujdj><header data-astro-cid-s35pujdj><p class="eyebrow" data-astro-cid-s35pujdj>Project · active</p><h1 data-astro-cid-s35pujdj>Gatlinburg Eats</h1><p class="dek" data-astro-cid-s35pujdj>Three years of my own research into where to eat around Gatlinburg and the Smokies.</p><div class="actions" data-astro-cid-s35pujdj><a class="button button-primary" href="https://kevininscoe.com/gatlinburgeats/" data-astro-cid-s35pujdj>Visit project</a></div><ul class="tags" aria-label="Project technologies" data-astro-cid-s35pujdj><li class="tag" data-astro-cid-s35pujdj>Research</li><li class="tag" data-astro-cid-s35pujdj>Google Sheets</li></ul></header><img class="hero-image" src="/media/gatlinburg_eats_logo.png" alt="" data-astro-cid-s35pujdj><div class="prose prose-site" data-astro-cid-s35pujdj><p>A personal, non-commercial guide to restaurants in Gatlinburg and the Great Smoky
+Mountains area, researched first-hand over three years. It lives in a published
+Google Sheet today; the plan is a filterable database by town and food category.</p>
+<p>See <a href="/gatlinburgeats/">Gatlinburg Eats</a> for the guide itself, and <a href="/accessiblegatlinburg/">Accessible Gatlinburg</a> for
+the accessibility companion now under way.</p>
+</div></article></main><footer data-astro-cid-jo6i4kqk><div class="site-shell footer-inner" data-astro-cid-jo6i4kqk><div data-astro-cid-jo6i4kqk><strong data-astro-cid-jo6i4kqk>Kevin P. Inscoe</strong><p data-astro-cid-jo6i4kqk>Site Reliability, Platform, Cloud and Linux Engineer</p><p data-astro-cid-jo6i4kqk>© 1995–2026 Kevin P. Inscoe</p></div><ul data-astro-cid-jo6i4kqk><li data-astro-cid-jo6i4kqk><a href="https://github.com/kevinpinscoe" rel="me" data-astro-cid-jo6i4kqk>GitHub</a></li><li data-astro-cid-jo6i4kqk><a href="https://www.linkedin.com/in/kevininscoe/" rel="me" data-astro-cid-jo6i4kqk>LinkedIn</a></li><li data-astro-cid-jo6i4kqk><a href="https://wiki.kevininscoe.com/wiki/" rel="me" data-astro-cid-jo6i4kqk>Wiki</a></li><li data-astro-cid-jo6i4kqk><a href="https://www.qrz.com/db/KE3VIN" rel="me" data-astro-cid-jo6i4kqk>QRZ · KE3VIN</a></li></ul></div></footer></body></html>

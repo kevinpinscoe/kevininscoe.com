@@ -1,0 +1,46 @@
+<!DOCTYPE html><html lang="en"><head><script>
+      (() => {
+        const saved = localStorage.getItem("theme");
+        const dark =
+          saved === "dark" ||
+          (!saved && window.matchMedia("(prefers-color-scheme: dark)").matches);
+        document.documentElement.classList.toggle("dark", dark);
+      })();
+    </script><meta charset="UTF-8"><meta name="viewport" content="width=device-width"><meta name="generator" content="Astro v7.0.9"><meta name="description" content="Kevin's own research into where to eat in Gatlinburg and the Great Smoky Mountains area."><link rel="canonical" href="https://kevininscoe.com/gatlinburgeats/"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate" type="application/rss+xml" title="Kevin P. Inscoe RSS" href="/rss.xml"><title>Gatlinburg Eats — Kevin P. Inscoe</title><meta property="og:type" content="website"><meta property="og:title" content="Gatlinburg Eats — Kevin P. Inscoe"><meta property="og:description" content="Kevin's own research into where to eat in Gatlinburg and the Great Smoky Mountains area."><meta property="og:url" content="https://kevininscoe.com/gatlinburgeats/"><meta property="og:image" content="https://kevininscoe.com/og-default.svg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Gatlinburg Eats — Kevin P. Inscoe"><meta name="twitter:description" content="Kevin's own research into where to eat in Gatlinburg and the Great Smoky Mountains area."><meta name="twitter:image" content="https://kevininscoe.com/og-default.svg"><!-- Domain verification for Have I Been Pwned, carried over from the legacy site. --><meta name="have-i-been-pwned-verification" content="dweb_q097yox616ipk49fui3zszt0"><style>.page[data-astro-cid-z7xolria]{padding:5rem 1rem 0}
+</style><link rel="stylesheet" href="/_astro/BaseLayout.DKLndzdL.css"></head><body><header class="site-header" data-astro-cid-nen7h5rs><div class="site-shell header-inner" data-astro-cid-nen7h5rs><a class="site-name" href="/" data-astro-cid-nen7h5rs>Kevin P. Inscoe</a><nav aria-label="Primary navigation" data-astro-cid-nen7h5rs><ul data-astro-cid-nen7h5rs><li data-astro-cid-nen7h5rs><a href="/" data-astro-cid-nen7h5rs>Home</a></li><li data-astro-cid-nen7h5rs><a href="/about/" data-astro-cid-nen7h5rs>About</a></li><li data-astro-cid-nen7h5rs><a href="/projects/" data-astro-cid-nen7h5rs>Projects</a></li><li data-astro-cid-nen7h5rs><a href="/resume/" data-astro-cid-nen7h5rs>Résumé</a></li><li data-astro-cid-nen7h5rs><a href="/contact/" data-astro-cid-nen7h5rs>Contact</a></li></ul></nav><button id="theme-toggle" class="theme-toggle" type="button" aria-label="Change color theme" data-astro-cid-l6lhmie6><span aria-hidden="true" data-astro-cid-l6lhmie6>◐</span><span class="theme-label" data-astro-cid-l6lhmie6>Theme</span></button><script>
+  const root = document.documentElement;
+  const button = document.getElementById("theme-toggle");
+
+  function preferredTheme() {
+    const saved = localStorage.getItem("theme");
+    if (saved === "light" || saved === "dark") return saved;
+    return window.matchMedia("(prefers-color-scheme: dark)").matches
+      ? "dark"
+      : "light";
+  }
+
+  function applyTheme(theme) {
+    root.classList.toggle("dark", theme === "dark");
+    root.dataset.theme = theme;
+  }
+
+  applyTheme(preferredTheme());
+
+  button?.addEventListener("click", () => {
+    const next = root.classList.contains("dark") ? "light" : "dark";
+    localStorage.setItem("theme", next);
+    applyTheme(next);
+  });
+</script></div></header><main><article class="content-column prose prose-site page" data-astro-cid-z7xolria><p><img src="/media/gatlinburg_eats_logo.png" alt="Gatlinburg Eats by Kevin"></p>
+<h1 id="gatlinburg-eats-by-kevin">Gatlinburg Eats by Kevin</h1>
+<p>This is original research I have been doing for the past three years. I live in
+the area and put it together for my own enjoyment. I am not in the restaurant
+business, nor do I profit from this in any way.</p>
+<p>Eventually I will turn this into a database, with a way to filter by city or
+town, food category and so on, and a better presentation. For now it lives in
+Google Sheets:</p>
+<p><strong><a href="https://docs.google.com/spreadsheets/d/e/2PACX-1vTPbe-ZjSHH9ls-NujmwMDToQtDEfxFxXpwWYy9Iy0GH5Ddpw81jeqYIe2_YCXyesWmomx1OX_4NszV/pubhtml">Open the Gatlinburg Eats spreadsheet</a></strong></p>
+<p>I am also starting a companion guide to accessibility in Gatlinburg, written from
+the point of view of someone partially disabled:
+<a href="/accessiblegatlinburg/">Accessible Gatlinburg</a>.</p>
+</article></main><footer data-astro-cid-jo6i4kqk><div class="site-shell footer-inner" data-astro-cid-jo6i4kqk><div data-astro-cid-jo6i4kqk><strong data-astro-cid-jo6i4kqk>Kevin P. Inscoe</strong><p data-astro-cid-jo6i4kqk>Site Reliability, Platform, Cloud and Linux Engineer</p><p data-astro-cid-jo6i4kqk>© 1995–2026 Kevin P. Inscoe</p></div><ul data-astro-cid-jo6i4kqk><li data-astro-cid-jo6i4kqk><a href="https://github.com/kevinpinscoe" rel="me" data-astro-cid-jo6i4kqk>GitHub</a></li><li data-astro-cid-jo6i4kqk><a href="https://www.linkedin.com/in/kevininscoe/" rel="me" data-astro-cid-jo6i4kqk>LinkedIn</a></li><li data-astro-cid-jo6i4kqk><a href="https://wiki.kevininscoe.com/wiki/" rel="me" data-astro-cid-jo6i4kqk>Wiki</a></li><li data-astro-cid-jo6i4kqk><a href="https://www.qrz.com/db/KE3VIN" rel="me" data-astro-cid-jo6i4kqk>QRZ · KE3VIN</a></li></ul></div></footer></body></html>

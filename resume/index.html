@@ -1,0 +1,173 @@
+<!DOCTYPE html><html lang="en"><head><script>
+      (() => {
+        const saved = localStorage.getItem("theme");
+        const dark =
+          saved === "dark" ||
+          (!saved && window.matchMedia("(prefers-color-scheme: dark)").matches);
+        document.documentElement.classList.toggle("dark", dark);
+      })();
+    </script><meta charset="UTF-8"><meta name="viewport" content="width=device-width"><meta name="generator" content="Astro v7.0.9"><meta name="description" content="Résumé of Kevin P. Inscoe — platform, SRE, Linux, Go and Python software engineer."><link rel="canonical" href="https://kevininscoe.com/resume/"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate" type="application/rss+xml" title="Kevin P. Inscoe RSS" href="/rss.xml"><title>Résumé — Kevin P. Inscoe</title><meta property="og:type" content="website"><meta property="og:title" content="Résumé — Kevin P. Inscoe"><meta property="og:description" content="Résumé of Kevin P. Inscoe — platform, SRE, Linux, Go and Python software engineer."><meta property="og:url" content="https://kevininscoe.com/resume/"><meta property="og:image" content="https://kevininscoe.com/og-default.svg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Résumé — Kevin P. Inscoe"><meta name="twitter:description" content="Résumé of Kevin P. Inscoe — platform, SRE, Linux, Go and Python software engineer."><meta name="twitter:image" content="https://kevininscoe.com/og-default.svg"><!-- Domain verification for Have I Been Pwned, carried over from the legacy site. --><meta name="have-i-been-pwned-verification" content="dweb_q097yox616ipk49fui3zszt0"><style>.page[data-astro-cid-z7xolria]{padding:5rem 1rem 0}
+</style><link rel="stylesheet" href="/_astro/BaseLayout.DKLndzdL.css"></head><body><header class="site-header" data-astro-cid-nen7h5rs><div class="site-shell header-inner" data-astro-cid-nen7h5rs><a class="site-name" href="/" data-astro-cid-nen7h5rs>Kevin P. Inscoe</a><nav aria-label="Primary navigation" data-astro-cid-nen7h5rs><ul data-astro-cid-nen7h5rs><li data-astro-cid-nen7h5rs><a href="/" data-astro-cid-nen7h5rs>Home</a></li><li data-astro-cid-nen7h5rs><a href="/about/" data-astro-cid-nen7h5rs>About</a></li><li data-astro-cid-nen7h5rs><a href="/projects/" data-astro-cid-nen7h5rs>Projects</a></li><li data-astro-cid-nen7h5rs><a href="/resume/" aria-current="page" data-astro-cid-nen7h5rs>Résumé</a></li><li data-astro-cid-nen7h5rs><a href="/contact/" data-astro-cid-nen7h5rs>Contact</a></li></ul></nav><button id="theme-toggle" class="theme-toggle" type="button" aria-label="Change color theme" data-astro-cid-l6lhmie6><span aria-hidden="true" data-astro-cid-l6lhmie6>◐</span><span class="theme-label" data-astro-cid-l6lhmie6>Theme</span></button><script>
+  const root = document.documentElement;
+  const button = document.getElementById("theme-toggle");
+
+  function preferredTheme() {
+    const saved = localStorage.getItem("theme");
+    if (saved === "light" || saved === "dark") return saved;
+    return window.matchMedia("(prefers-color-scheme: dark)").matches
+      ? "dark"
+      : "light";
+  }
+
+  function applyTheme(theme) {
+    root.classList.toggle("dark", theme === "dark");
+    root.dataset.theme = theme;
+  }
+
+  applyTheme(preferredTheme());
+
+  button?.addEventListener("click", () => {
+    const next = root.classList.contains("dark") ? "light" : "dark";
+    localStorage.setItem("theme", next);
+    applyTheme(next);
+  });
+</script></div></header><main><article class="content-column prose prose-site page" data-astro-cid-z7xolria><h1 id="résumé">Résumé</h1>
+<p><strong>Kevin P. Inscoe</strong> · Greeneville, Tennessee</p>
+<p>Download: <a href="/resume/resumeofkevinpinscoe.pdf">PDF</a> ·
+<a href="/resume/resumeofkevinpinscoe.rtf">RTF / Word</a> ·
+<a href="https://www.linkedin.com/in/kevininscoe/">LinkedIn</a> ·
+<a href="https://github.com/kevinpinscoe">GitHub</a></p>
+<h2 id="platform-engineer">Platform Engineer</h2>
+<p>Platform, SRE, Linux, Go and Python software engineer with 38 years of systems,
+virtualization, containerization, deployment, web and development experience.</p>
+<h2 id="professional-experience-prior-25-years">Professional experience (prior 25 years)</h2>
+<h3 id="senior-site-reliability-engineer--acs-technologies-2020present">Senior Site Reliability Engineer — ACS Technologies, 2020–present</h3>
+<p>Platform and site reliability engineering. Deploy and provision monolithic and
+microservice applications for R&amp;D engineering teams, working in the SRE team on a
+bi-weekly scrum. Responsibilities include:</p>
+<ul>
+<li>Cloud orchestration, scaffolding, provisioning and monitoring for AWS and
+Microsoft Azure, using AWS EC2 and AWS EKS (Kubernetes), with HashiCorp
+Terraform, Terragrunt, Pulumi and custom tools written in Go.</li>
+<li>Converting microservices from EC2 instances to AWS EKS deployments using Helm
+and custom tooling.</li>
+<li>Data migrations including PostgreSQL, Microsoft SQL Server, Redis, OpenSearch
+and Couchbase.</li>
+<li>Distributed systems management using AWS Systems Manager.</li>
+<li>Networking and VPN technologies such as Tailscale and AWS VPC peering.</li>
+<li>Continuous integration and deployment using GitHub Actions, Jenkins, Octopus,
+TeamCity, AWS S3, AWS CodeDeploy and custom tools.</li>
+<li>Message streaming, management, and backup and recovery using persistent
+volumes in Kubernetes with clustered NATS and JetStream.</li>
+<li>Metrics and log forwarding to Datadog, with monitors and reports built from
+Datadog metrics.</li>
+<li>Installation and infrastructure support for database and ETL tools such as
+SQL Sentry and Qlik.</li>
+<li>Platform engineering tools such as Retool.</li>
+</ul>
+<h3 id="staff-engineer--houghton-mifflin-harcourt-20022020">Staff Engineer — Houghton Mifflin Harcourt, 2002–2020</h3>
+<p>Site reliability engineer. Deployed AWS infrastructure for engineering teams using
+HashiCorp Terraform, working in teams on a bi-weekly scrum. More recent
+responsibilities included:</p>
+<ul>
+<li>Deploying AWS infrastructure and resources through automation and pull
+requests with Terraform and Jenkins; AWS SDKs including the CLI and Python.</li>
+<li>Cost reduction: identified under-utilized resources and cut monthly spend by
+$1,300 a month in a single year.</li>
+<li>Metrics and log forwarding to Datadog, monitors and reports, alert routing to
+PagerDuty, and health reports from the AWS Personal Health Dashboard to SNS
+topics and PagerDuty.</li>
+<li>AWS cost and tagging compliance tools in Python and Terraform.</li>
+<li>Tooling (usually AWS Lambda and Python) to ship CDN (Akamai) logs to an ELK
+stack.</li>
+<li>Supporting multiple nine-node MarkLogic high-performance clusters: scale-out,
+separating data and e-nodes, migrations, XQuery scripting, backup and restore,
+and forest and replica administration in AWS.</li>
+<li>Akamai administration: properties, headers, spoof-testing the staging network,
+authenticated requests to AWS S3 origins, content deployment and purge,
+NetStorage, and API programming in Python.</li>
+<li>Shared Terraform modules for use across multiple AWS environments.</li>
+<li>AWS VPCs, subnets, routing and gateways, through the console and Terraform;
+VPN and Direct Connect links to existing infrastructure; virtual private
+gateway associations.</li>
+<li>AWS CloudFormation, deferring mostly to Terraform for provisioning.</li>
+<li>Implementing, retiring and monitoring EC2, S3, RDS, SQS, SNS, MQ and Lambda;
+auto-scaling with ELB load balancers and WAFs; ACM certificates; IAM best
+practice including roles, STS tokens and cross-account access.</li>
+<li>Backup and recovery with N2WS Backup &amp; Recovery (CPM), EC2 AMIs and snapshots.</li>
+<li>Linux and Windows patch management on EC2 using SaltStack, with SSH access via
+AWS Systems Manager.</li>
+<li>AMI creation with Packer.</li>
+<li>Linux configuration management with SaltStack, Chef, AWS OpsWorks and Systems
+Manager.</li>
+<li>AWS storage: NFS, EFS and EBS.</li>
+<li>Migrated more than seventy applications from traditional infrastructure into
+AWS.</li>
+<li>Terraform pull-request workflows with Atlantis and Terraform Enterprise.</li>
+<li>Java web applications on IBM WebSphere, JBoss, GlassFish and Tomcat.</li>
+<li>Scalable web application clusters using NGINX, HAProxy, PHP-FPM, Memcached
+and Amazon ElastiCache.</li>
+<li>Numerous tools and one-offs in Bash, Java, PHP and Python.</li>
+<li>Public and private DNS: AWS Route 53, Active Directory and BIND, DNS spoofing
+and blackholing, with Dnsmasq, Squid and Privoxy.</li>
+<li>SMTP gateways with Postfix, anti-spam and DNSBL/RBL, SPF, DKIM and DMARC, and
+AWS SES.</li>
+<li>Mentoring engineering and content-management staff on infrastructure, Linux
+engineering and repository best practice.</li>
+<li>Administering and migrating large (2 TB+) Subversion, CVS and Git
+repositories, and teaching Git best practice.</li>
+</ul>
+<p>The complete employment history is on
+<a href="https://www.linkedin.com/in/kevininscoe/">LinkedIn</a>.</p>
+<h2 id="technical-experience">Technical experience</h2>
+<h3 id="open-source">Open source</h3>
+<p>Contributions to the Gentoo Linux project, such as ebuilds and bug fixes.</p>
+<h3 id="languages-and-tools">Languages and tools</h3>
+<table>
+<thead>
+<tr>
+<th>Language or tool</th>
+<th style="text-align: right">Years</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bash / shell script</td>
+<td style="text-align: right">35</td>
+</tr>
+<tr>
+<td>Perl</td>
+<td style="text-align: right">32</td>
+</tr>
+<tr>
+<td>HTML</td>
+<td style="text-align: right">30</td>
+</tr>
+<tr>
+<td>PHP</td>
+<td style="text-align: right">15</td>
+</tr>
+<tr>
+<td>Python</td>
+<td style="text-align: right">8</td>
+</tr>
+<tr>
+<td>HashiCorp Terraform</td>
+<td style="text-align: right">7</td>
+</tr>
+<tr>
+<td>SaltStack</td>
+<td style="text-align: right">3</td>
+</tr>
+<tr>
+<td>Go</td>
+<td style="text-align: right">2</td>
+</tr>
+</tbody>
+</table>
+<p>Working knowledge of Java, GNU C++, x86 assembly (MASM), COBOL and Pascal.</p>
+<h3 id="other-skills">Other skills</h3>
+<p>Vault, Terraform Enterprise, Linode, Apache, Jira, Confluence, PyCharm, YAML,
+JSON, XML, CSS, PowerShell, Visual Basic, VAX, OpenVMS, Solaris, ZFS, Solaris
+Zones, Google Cloud (GCP) and Nagios.</p>
+</article></main><footer data-astro-cid-jo6i4kqk><div class="site-shell footer-inner" data-astro-cid-jo6i4kqk><div data-astro-cid-jo6i4kqk><strong data-astro-cid-jo6i4kqk>Kevin P. Inscoe</strong><p data-astro-cid-jo6i4kqk>Site Reliability, Platform, Cloud and Linux Engineer</p><p data-astro-cid-jo6i4kqk>© 1995–2026 Kevin P. Inscoe</p></div><ul data-astro-cid-jo6i4kqk><li data-astro-cid-jo6i4kqk><a href="https://github.com/kevinpinscoe" rel="me" data-astro-cid-jo6i4kqk>GitHub</a></li><li data-astro-cid-jo6i4kqk><a href="https://www.linkedin.com/in/kevininscoe/" rel="me" data-astro-cid-jo6i4kqk>LinkedIn</a></li><li data-astro-cid-jo6i4kqk><a href="https://wiki.kevininscoe.com/wiki/" rel="me" data-astro-cid-jo6i4kqk>Wiki</a></li><li data-astro-cid-jo6i4kqk><a href="https://www.qrz.com/db/KE3VIN" rel="me" data-astro-cid-jo6i4kqk>QRZ · KE3VIN</a></li></ul></div></footer></body></html>

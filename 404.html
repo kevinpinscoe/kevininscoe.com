@@ -1,0 +1,34 @@
+<!DOCTYPE html><html lang="en"><head><script>
+      (() => {
+        const saved = localStorage.getItem("theme");
+        const dark =
+          saved === "dark" ||
+          (!saved && window.matchMedia("(prefers-color-scheme: dark)").matches);
+        document.documentElement.classList.toggle("dark", dark);
+      })();
+    </script><meta charset="UTF-8"><meta name="viewport" content="width=device-width"><meta name="generator" content="Astro v7.0.9"><meta name="description" content="Kevin P. Inscoe — site reliability, platform, cloud and Linux engineer, software developer, and Unix graybeard in Greeneville, Tennessee."><link rel="canonical" href="https://kevininscoe.com/404/"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate" type="application/rss+xml" title="Kevin P. Inscoe RSS" href="/rss.xml"><title>Page not found — Kevin P. Inscoe</title><meta property="og:type" content="website"><meta property="og:title" content="Page not found — Kevin P. Inscoe"><meta property="og:description" content="Kevin P. Inscoe — site reliability, platform, cloud and Linux engineer, software developer, and Unix graybeard in Greeneville, Tennessee."><meta property="og:url" content="https://kevininscoe.com/404/"><meta property="og:image" content="https://kevininscoe.com/og-default.svg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Page not found — Kevin P. Inscoe"><meta name="twitter:description" content="Kevin P. Inscoe — site reliability, platform, cloud and Linux engineer, software developer, and Unix graybeard in Greeneville, Tennessee."><meta name="twitter:image" content="https://kevininscoe.com/og-default.svg"><!-- Domain verification for Have I Been Pwned, carried over from the legacy site. --><meta name="have-i-been-pwned-verification" content="dweb_q097yox616ipk49fui3zszt0"><style>.not-found[data-astro-cid-ibpinaeu]{padding:6rem 1rem}h1[data-astro-cid-ibpinaeu]{font-family:var(--font-serif);margin:.5rem 0 1rem;font-size:clamp(3rem,10vw,6rem);font-weight:400;line-height:.95}p[data-astro-cid-ibpinaeu]:not(.eyebrow){color:var(--muted)}
+</style><link rel="stylesheet" href="/_astro/BaseLayout.DKLndzdL.css"></head><body><header class="site-header" data-astro-cid-nen7h5rs><div class="site-shell header-inner" data-astro-cid-nen7h5rs><a class="site-name" href="/" data-astro-cid-nen7h5rs>Kevin P. Inscoe</a><nav aria-label="Primary navigation" data-astro-cid-nen7h5rs><ul data-astro-cid-nen7h5rs><li data-astro-cid-nen7h5rs><a href="/" data-astro-cid-nen7h5rs>Home</a></li><li data-astro-cid-nen7h5rs><a href="/about/" data-astro-cid-nen7h5rs>About</a></li><li data-astro-cid-nen7h5rs><a href="/projects/" data-astro-cid-nen7h5rs>Projects</a></li><li data-astro-cid-nen7h5rs><a href="/resume/" data-astro-cid-nen7h5rs>Résumé</a></li><li data-astro-cid-nen7h5rs><a href="/contact/" data-astro-cid-nen7h5rs>Contact</a></li></ul></nav><button id="theme-toggle" class="theme-toggle" type="button" aria-label="Change color theme" data-astro-cid-l6lhmie6><span aria-hidden="true" data-astro-cid-l6lhmie6>◐</span><span class="theme-label" data-astro-cid-l6lhmie6>Theme</span></button><script>
+  const root = document.documentElement;
+  const button = document.getElementById("theme-toggle");
+
+  function preferredTheme() {
+    const saved = localStorage.getItem("theme");
+    if (saved === "light" || saved === "dark") return saved;
+    return window.matchMedia("(prefers-color-scheme: dark)").matches
+      ? "dark"
+      : "light";
+  }
+
+  function applyTheme(theme) {
+    root.classList.toggle("dark", theme === "dark");
+    root.dataset.theme = theme;
+  }
+
+  applyTheme(preferredTheme());
+
+  button?.addEventListener("click", () => {
+    const next = root.classList.contains("dark") ? "light" : "dark";
+    localStorage.setItem("theme", next);
+    applyTheme(next);
+  });
+</script></div></header><main><section class="content-column not-found" data-astro-cid-ibpinaeu><p class="eyebrow" data-astro-cid-ibpinaeu>404</p><h1 data-astro-cid-ibpinaeu>Page not found</h1><p data-astro-cid-ibpinaeu>The requested page does not exist or has moved.</p><a class="button button-primary" href="/" data-astro-cid-ibpinaeu>Return home</a></section></main><footer data-astro-cid-jo6i4kqk><div class="site-shell footer-inner" data-astro-cid-jo6i4kqk><div data-astro-cid-jo6i4kqk><strong data-astro-cid-jo6i4kqk>Kevin P. Inscoe</strong><p data-astro-cid-jo6i4kqk>Site Reliability, Platform, Cloud and Linux Engineer</p><p data-astro-cid-jo6i4kqk>© 1995–2026 Kevin P. Inscoe</p></div><ul data-astro-cid-jo6i4kqk><li data-astro-cid-jo6i4kqk><a href="https://github.com/kevinpinscoe" rel="me" data-astro-cid-jo6i4kqk>GitHub</a></li><li data-astro-cid-jo6i4kqk><a href="https://www.linkedin.com/in/kevininscoe/" rel="me" data-astro-cid-jo6i4kqk>LinkedIn</a></li><li data-astro-cid-jo6i4kqk><a href="https://wiki.kevininscoe.com/wiki/" rel="me" data-astro-cid-jo6i4kqk>Wiki</a></li><li data-astro-cid-jo6i4kqk><a href="https://www.qrz.com/db/KE3VIN" rel="me" data-astro-cid-jo6i4kqk>QRZ · KE3VIN</a></li></ul></div></footer></body></html>
